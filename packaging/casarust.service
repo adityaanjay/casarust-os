@@ -1,0 +1,21 @@
+[Unit]
+Description=CasaRust OS - lightweight home server (CasaOS reimplementation in Rust)
+After=network-online.target docker.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+ExecStart=/usr/local/bin/casarust
+Restart=on-failure
+RestartSec=3
+# Hardening
+DynamicUser=no
+NoNewPrivileges=true
+ProtectSystem=full
+ProtectHome=read-only
+PrivateTmp=true
+ReadWritePaths=/var/lib/casarust /var/log/casarust
+LimitNOFILE=8192
+
+[Install]
+WantedBy=multi-user.target

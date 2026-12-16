@@ -1,0 +1,27 @@
+:root { --bg:#f4f5f7; --card:#fff; --accent:#2f6fed; --text:#222; }
+* { box-sizing:border-box; }
+body { margin:0; font-family:system-ui,sans-serif; background:var(--bg); color:var(--text); }
+.hidden { display:none !important; }
+.center { display:flex; align-items:center; justify-content:center; height:100vh; }
+.card { background:var(--card); padding:2rem; border-radius:12px; box-shadow:0 2px 12px rgba(0,0,0,.08); width:320px; display:flex; flex-direction:column; gap:.7rem; }
+input, button, select { padding:.6rem .8rem; border:1px solid #ccc; border-radius:8px; font-size:1rem; }
+button { background:var(--accent); color:#fff; border:none; cursor:pointer; }
+button.secondary { background:#888; }
+header { display:flex; align-items:center; gap:1rem; padding:.6rem 1.2rem; background:var(--card); box-shadow:0 1px 4px rgba(0,0,0,.06); position:sticky; top:0; }
+.brand { font-weight:700; color:var(--accent); }
+nav { display:flex; gap:.4rem; flex:1; }
+nav a { padding:.4rem .8rem; border-radius:8px; cursor:pointer; }
+nav a.active, nav a:hover { background:#e8eefc; color:var(--accent); }
+main { padding:1.2rem; max-width:1200px; margin:0 auto; }
+.grid { display:grid; gap:1rem; grid-template-columns:repeat(auto-fill,minmax(280px,1fr)); }
+.card.small { box-shadow:0 1px 6px rgba(0,0,0,.06); padding:1rem; width:auto; }
+.bar { height:10px; background:#e5e7eb; border-radius:6px; overflow:hidden; }
+.bar>div { height:100%; background:var(--accent); }
+table { width:100%; border-collapse:collapse; background:var(--card); border-radius:8px; }
+th, td { text-align:left; padding:.55rem .8rem; border-bottom:1px solid #eee; font-size:.92rem; }
+.error { color:#c0392b; }
+pre#term { background:#111; color:#d4d4d4; padding:1rem; min-height:300px; max-height:420px; overflow:auto; border-radius:8px; font-size:.85rem; }
+.muted { color:#777; font-size:.85rem; }
+.row { display:flex; gap:.5rem; align-items:center; }
+.badge { padding:.15rem .55rem; border-radius:10px; font-size:.75rem; background:#e8eefc; color:var(--accent); }
+.ok { background:#e3f7e8; color:#1c7c3c; } .stopped { background:#fdeaea; color:#b03030; }

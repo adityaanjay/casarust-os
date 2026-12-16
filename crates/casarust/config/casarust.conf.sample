@@ -1,0 +1,26 @@
+# CasaRust OS configuration sample
+# Install to /etc/casarust/casarust.conf
+
+[app]
+# db_path = "/var/lib/casarust"
+# data_path = "/var/lib/casarust/data"
+# log_path = "/var/log/casarust"
+# Optional remote app store catalog (JSON, CasaOS appstore-compatible)
+# appstore_url = ""
+
+[server]
+http_port = 8089
+run_mode = "release"
+
+[security]
+# Commands the terminal API may execute (basename match, no shell involved)
+allowed_commands = ["ls", "cat", "df", "free", "uname", "uptime", "date", "hostname", "ip", "du", "ps", "id", "whoami", "head", "tail", "wc", "find", "grep", "stat", "vmstat", "lscpu"]
+session_ttl_hours = 24
+rate_limit_per_minute = 30
+max_request_body_mb = 512
+file_roots = ["/"]
+write_protected_paths = ["/etc", "/boot", "/usr", "/bin", "/sbin", "/lib", "/lib64", "/proc", "/sys", "/dev"]
+
+[update]
+channel = "stable"
+# update_api = ""

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CasaRust OS</title>
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<div id="login-view" class="center hidden">
+  <div class="card">
+    <h1>CasaRust OS</h1>
+    <p id="login-hint"></p>
+    <input id="username" placeholder="Username" autocomplete="username">
+    <input id="password" type="password" placeholder="Password" autocomplete="current-password">
+    <button id="login-btn">Sign in</button>
+    <p id="login-error" class="error"></p>
+  </div>
+</div>
+<div id="app-view" class="hidden">
+  <header>
+    <span class="brand">CasaRust OS</span>
+    <nav id="nav">
+      <a data-page="dashboard" class="active">Dashboard</a>
+      <a data-page="apps">Apps</a>
+      <a data-page="store">App Store</a>
+      <a data-page="files">Files</a>
+      <a data-page="docker">Docker</a>
+      <a data-page="terminal">Terminal</a>
+      <a data-page="settings">Settings</a>
+    </nav>
+    <span id="user-badge"></span>
+    <button id="logout-btn">Logout</button>
+  </header>
+  <main id="content"></main>
+</div>
+<script src="/assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+Package: casarust
+Version: 0.1.0
+Section: admin
+Priority: optional
+Architecture: amd64
+Depends: libc6 (>= 2.28)
+Recommends: docker.io
+Maintainer: CasaRust contributors
+Description: Lightweight home server (CasaOS reimplementation in Rust)
+ CasaRust OS is a single-binary Rust reimplementation of CasaOS providing
+ dashboard, app store, Docker app management, file manager, storage
+ detection, notifications, backup and a hardened web API.
